@@ -1,0 +1,49 @@
+
+[tool.poetry]
+name = "build_agent"
+version = "0.1.0"
+description = "Python Tasks for the project"
+authors = ["Celena"]
+
+[[tool.poetry.source]]
+name = "pypi_with_cert"
+url = "https://pypi.org/simple"
+default = true
+
+[tool.poetry.dependencies]
+adal = "*"
+aiohttp = "^3.6"
+azure-cli-core = "*"
+azure-common = "^1.1.25"
+azure-data-tables = "12.0.0b1"
+azure-graphrbac = "^0.61.1"
+azure-keyvault = "1.1.0"
+azure-mgmt-compute = "^12.1.0"
+azure-mgmt-datafactory = ">=0.010,<=0.13"
+azure-mgmt-databricks = "^0.1.0"
+azure-mgmt-keyvault = "*"
+azure-mgmt-loganalytics = "^0.2.0"
+azure-mgmt-network = "*"
+azure-mgmt-rdbms = "^2.0.0"
+azure-mgmt-servicebus = "^0.6.0"
+azure-mgmt-storage = "16.0.0"
+azure-mgmt-web = "^0.45.0"
+azure-servicebus = "*"
+azure-storage-blob = "^12.5"
+azure-storage-file-share = "^12.2"
+azure-storage-file-datalake = "*"
+azure-storage-queue = "^12.1"
+msal-extensions = "*"
+requests ="*"
+unittest-xml-reporting = "*"
+urllib3 = "^1.26.5"
+azure-keyvault-keys = "^4.3.1"
+python = ">=3.8, <4"
+
+[tool.poetry.dev-dependencies]
+flake8 = "^3.7"
+black = { version = "*", allow-prereleases = true }
+
+[build-system]
+requires = ["poetry>=0.12"]
+build-backend = "poetry.masonry.api"
